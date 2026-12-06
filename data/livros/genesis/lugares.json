@@ -1,0 +1,86 @@
+[
+  {
+    "id": "eden", "name": "Éden", "modernName": null, "latitude": null, "longitude": null,
+    "certainty": "desconhecida",
+    "references": ["Gn 2:8-14", "Ez 28:13"],
+    "summary": "Jardim onde Deus colocou o homem. O texto cita os rios Tigre e Eufrates, mas a localização não é identificável.",
+    "findings": []
+  },
+  {
+    "id": "ararate", "name": "Montes de Ararate", "modernName": "Região de Urartu (leste da Turquia e Armênia)", "latitude": 39.7, "longitude": 44.3,
+    "certainty": "regiao",
+    "references": ["Gn 8:4", "2Rs 19:37", "Jr 51:27"],
+    "summary": "O texto fala de uma região montanhosa, não de um pico. O nome corresponde ao reino de Urartu, citado em inscrições assírias.",
+    "findings": [
+      { "title": "Reino de Urartu em fontes assírias", "summary": "Inscrições assírias do 1º milênio a.C. mencionam Urartu na região do lago Van.", "sources": [ { "title": "Inscrições reais assírias", "detail": "Ex.: anais de Salmaneser III", "url": null } ] }
+    ]
+  },
+  {
+    "id": "sinar", "name": "Sinar", "modernName": "Sul da Mesopotâmia (Iraque)", "latitude": 32.54, "longitude": 44.42,
+    "certainty": "regiao",
+    "references": ["Gn 10:10", "Gn 11:2", "Dn 1:2"],
+    "summary": "Planície entre o Tigre e o Eufrates onde ficavam Babel, Ereque e Acade (Gn 10:10). Coordenada aponta para Babilônia.",
+    "findings": [
+      { "title": "Zigurate Etemenanki, Babilônia", "summary": "Torre-templo em degraus escavada por Robert Koldewey (1899–1917). É contexto arquitetônico, não identificação da torre de Gn 11.", "sources": [ { "title": "R. Koldewey, Das wieder erstehende Babylon", "detail": "1913", "url": null } ] }
+    ]
+  },
+  {
+    "id": "ur", "name": "Ur dos caldeus", "modernName": "Tell el-Muqayyar, Iraque", "latitude": 30.9626, "longitude": 46.1031,
+    "certainty": "provavel",
+    "references": ["Gn 11:28-31", "Gn 15:7", "Ne 9:7", "At 7:2-4"],
+    "summary": "Cidade de origem da família de Terá. A identificação com Ur do sul do Iraque é a mais aceita; alguns propõem uma Ur no norte da Mesopotâmia.",
+    "findings": [
+      { "title": "Escavações de Leonard Woolley", "summary": "Escavações (1922–1934) revelaram o zigurate de Ur-Nammu e o Cemitério Real.", "sources": [ { "title": "C. L. Woolley, Ur Excavations", "detail": "British Museum / Penn Museum", "url": null } ] }
+    ]
+  },
+  {
+    "id": "hara", "name": "Harã", "modernName": "Harran, Turquia", "latitude": 36.865, "longitude": 39.0317,
+    "certainty": "alta",
+    "references": ["Gn 11:31-32", "Gn 12:4-5", "Gn 27:43", "Gn 29:4", "At 7:4"],
+    "summary": "Cidade onde Terá morreu e de onde Abrão partiu; mais tarde, refúgio de Jacó junto a Labão.",
+    "findings": [
+      { "title": "Harã em textos de Mari e assírios", "summary": "O nome aparece em documentos do 2º milênio a.C. (Mari) e em textos assírios como centro do culto ao deus lua.", "sources": [ { "title": "Arquivos de Mari", "detail": "Tell Hariri, Síria", "url": null } ] }
+    ]
+  },
+  {
+    "id": "siquem", "name": "Siquém", "modernName": "Tell Balata, perto de Nablus", "latitude": 32.2133, "longitude": 35.2817,
+    "certainty": "alta",
+    "references": ["Gn 12:6-7", "Gn 33:18-20", "Gn 37:12-14", "Js 24:32", "Jo 4:5"],
+    "summary": "Primeiro lugar em Canaã onde Abrão levanta altar; Jacó compra ali um campo, onde José seria sepultado.",
+    "findings": [
+      { "title": "Escavações em Tell Balata", "summary": "Muralhas e um templo-fortaleza da Idade do Bronze Médio e Recente foram escavados no sítio.", "sources": [ { "title": "G. E. Wright, Shechem: The Biography of a Biblical City", "detail": "1965", "url": null } ] }
+    ]
+  },
+  {
+    "id": "betel", "name": "Betel (Luz)", "modernName": "Beitin (identificação mais citada)", "latitude": 31.9283, "longitude": 35.2389,
+    "certainty": "debatida",
+    "references": ["Gn 12:8", "Gn 13:3", "Gn 28:19", "Gn 35:1-15"],
+    "summary": "Lugar de altar de Abrão e do sonho de Jacó. Beitin é a identificação tradicional, mas há propostas alternativas.",
+    "findings": []
+  },
+  {
+    "id": "hebrom", "name": "Hebrom (Manre, Quiriate-Arba)", "modernName": "Hebron", "latitude": 31.5326, "longitude": 35.0998,
+    "certainty": "alta",
+    "references": ["Gn 13:18", "Gn 23:2-19", "Gn 35:27", "Gn 49:29-32"],
+    "summary": "Região onde Abraão habitou; ali comprou a caverna de Macpela, sepultura de Sara, Abraão, Isaque, Rebeca, Lia e Jacó.",
+    "findings": [
+      { "title": "Recinto herodiano de Macpela", "summary": "O edifício que marca o local tradicional da caverna foi construído no período herodiano (séc. I a.C.).", "sources": [ { "title": "Tradição judaica, cristã e islâmica sobre o local", "detail": null, "url": null } ] }
+    ]
+  },
+  {
+    "id": "moria", "name": "Terra de Moriá", "modernName": "Jerusalém (segundo 2Cr 3:1)", "latitude": 31.778, "longitude": 35.2354,
+    "certainty": "tradicional",
+    "references": ["Gn 22:2", "2Cr 3:1"],
+    "summary": "Monte do sacrifício de Isaque; 2Cr 3:1 o identifica com o local do templo de Salomão.",
+    "findings": []
+  },
+  {
+    "id": "egito", "name": "Egito (terra de Gósen)", "modernName": "Delta oriental do Nilo", "latitude": 30.8, "longitude": 31.8,
+    "certainty": "regiao",
+    "references": ["Gn 45:10", "Gn 46:28-34", "Gn 47:6, 27"],
+    "summary": "Região do delta onde a família de Jacó se estabeleceu.",
+    "findings": [
+      { "title": "Tell el-Dab'a (Avaris)", "summary": "Escavações de Manfred Bietak revelaram uma grande população de origem semita no delta durante o Bronze Médio.", "sources": [ { "title": "M. Bietak, Avaris: The Capital of the Hyksos", "detail": "1996", "url": null } ] }
+    ]
+  }
+]

@@ -1,0 +1,114 @@
+<header class="topo">
+  <div>
+    <p class="sobretitulo">Linha do tempo</p>
+    <h1>{{ book()?.name ?? 'Carregando…' }}</h1>
+  </div>
+  <div class="alternar" role="radiogroup" aria-label="Nível de detalhe">
+    <button type="button" role="radio" [attr.aria-checked]="depth() === 'resumo'"
+            [class.ativo]="depth() === 'resumo'" (click)="depth.set('resumo')">Resumo</button>
+    <button type="button" role="radio" [attr.aria-checked]="depth() === 'aprofundado'"
+            [class.ativo]="depth() === 'aprofundado'" (click)="depth.set('aprofundado')">Aprofundado</button>
+  </div>
+</header>
+
+@if (loadError()) {
+  <p class="aviso">Não foi possível carregar os dados. Verifique se a API está rodando.</p>
+}
+
+<div class="conteudo" [class.com-painel]="selected()">
+  <ol class="linha">
+    @for (period of periods(); track period.name) {
+      <li class="periodo">
+        <h2>{{ period.name }}</h2>
+        <ol>
+          @for (event of period.events; track event.id) {
+            <li>
+              <button type="button" class="evento" [class.selecionado]="selectedId() === event.id"
+                      [attr.aria-expanded]="selectedId() === event.id" (click)="select(event)">
+                <span class="data">{{ event.dating[0].label }}</span>
+                <span class="titulo">{{ event.title }}</span>
+                <span class="ref">{{ event.reference }}</span>
+                <span class="resumo">{{ event.summary }}</span>
+              </button>
+            </li>
+          }
+        </ol>
+      </li>
+    }
+  </ol>
+
+  @if (selected(); as ev) {
+    <aside class="painel" aria-live="polite">
+      <button type="button" class="fechar" aria-label="Fechar" (click)="selectedId.set(null)">×</button>
+      <p class="ref">{{ ev.reference }}</p>
+      <h2>{{ ev.title }}</h2>
+      <p>{{ ev.summary }}</p>
+      @if (depth() === 'aprofundado') {
+        <p>{{ ev.detail }}</p>
+      }
+
+      <h3>Datação</h3>
+      <ul class="datas">
+        @for (d of ev.dating; track d.label) {
+          <li><strong>{{ d.label }}</strong>@if (depth() === 'aprofundado') {<br /><small>{{ d.basis }}</small>}</li>
+        }
+      </ul>
+
+      @if (selectedPeople().length) {
+        <h3>Pessoas</h3>
+        <ul class="cartoes">
+          @for (p of selectedPeople(); track p.id) {
+            <li>
+              <strong>{{ p.name }}</strong>
+              @if (p.meaning) {<small> · {{ p.meaning }}</small>}
+              @if (depth() === 'aprofundado') {
+                <p>{{ p.summary }}</p>
+                @if (p.father) {<small>Pai: {{ personName(p.father) }}</small>}
+                @if (p.ageAtDeath) {<small> · Viveu {{ p.ageAtDeath }} anos</small>}
+              }
+            </li>
+          }
+        </ul>
+      }
+
+      @if (selectedPlaces().length) {
+        <h3>Lugares</h3>
+        <ul class="cartoes">
+          @for (pl of selectedPlaces(); track pl.id) {
+            <li>
+              <strong>{{ pl.name }}</strong>
+              @if (pl.modernName) {<small> · {{ pl.modernName }}</small>}
+              <br /><span class="selo">{{ certainty(pl) }}</span>
+              @if (depth() === 'aprofundado') {
+                <p>{{ pl.summary }}</p>
+                @for (f of pl.findings; track f.title) {
+                  <div class="achado">
+                    <strong>Achado: {{ f.title }}</strong>
+                    <p>{{ f.summary }}</p>
+                    <small>Fonte: @for (s of f.sources; track s.title) {{{ s.title }}@if (s.detail) { ({{ s.detail }})} }</small>
+                  </div>
+                }
+              }
+            </li>
+          }
+        </ul>
+      }
+
+      <h3>Leia também</h3>
+      <ul class="refs">
+        @for (r of ev.crossReferences; track r) {
+          <li>{{ r }}</li>
+        }
+      </ul>
+
+      @if (ev.curiosities.length) {
+        <h3>Curiosidades</h3>
+        <ul>
+          @for (c of ev.curiosities; track c) {
+            <li>{{ c }}</li>
+          }
+        </ul>
+      }
+    </aside>
+  }
+</div>

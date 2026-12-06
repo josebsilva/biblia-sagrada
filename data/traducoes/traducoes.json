@@ -1,0 +1,18 @@
+[
+  {
+    "id": "blivre",
+    "name": "Bíblia Livre",
+    "abbreviation": "BLIVRE",
+    "license": "Creative Commons (confirmar versão da licença ao importar o arquivo)",
+    "attribution": "Bíblia Livre, projeto colaborativo de tradução em português.",
+    "url": null
+  },
+  {
+    "id": "naa",
+    "name": "Nova Almeida Atualizada",
+    "abbreviation": "NAA",
+    "license": "© Sociedade Bíblica do Brasil. Texto completo só com licença da SBB.",
+    "attribution": "Nova Almeida Atualizada, © Sociedade Bíblica do Brasil, 2017.",
+    "url": "https://www.sbb.org.br"
+  }
+]

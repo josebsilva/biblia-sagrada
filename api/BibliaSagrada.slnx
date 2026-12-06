@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BibliaSagrada.Api.Tests/BibliaSagrada.Api.Tests.csproj" />
+  <Project Path="BibliaSagrada.Api/BibliaSagrada.Api.csproj" />
+</Solution>

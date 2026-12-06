@@ -1,0 +1,19 @@
+.barra {
+  padding: 0.75rem 1rem;
+  background: var(--cor-primaria);
+
+  .marca {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+}
+
+.rodape {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font-size: 0.8rem;
+  color: var(--cor-suave);
+}

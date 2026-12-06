@@ -1,0 +1,338 @@
+[
+  {
+    "id": "criacao",
+    "order": 10,
+    "period": "Origens (Gn 1–11)",
+    "title": "A criação",
+    "reference": "Gn 1:1–2:3",
+    "summary": "Deus cria os céus, a terra e a vida em seis dias e descansa no sétimo.",
+    "detail": "O relato é organizado em dias com uma estrutura repetida (\"Disse Deus\", \"houve tarde e manhã\"). Os três primeiros dias formam ambientes (luz, céu e mares, terra seca) e os três seguintes os preenchem (astros, aves e peixes, animais e o ser humano). O ser humano é criado à imagem de Deus (Gn 1:26-27) e o sétimo dia é abençoado e santificado (Gn 2:2-3).",
+    "dating": [
+      {
+        "chronology": "sem-consenso",
+        "label": "Sem data consensual",
+        "basis": "O texto não fornece datas absolutas; as propostas variam conforme a interpretação de Gn 1."
+      }
+    ],
+    "people": [
+      "adao",
+      "eva"
+    ],
+    "places": [],
+    "crossReferences": [
+      "Jo 1:1-3",
+      "Sl 33:6",
+      "Hb 11:3",
+      "Cl 1:16",
+      "Êx 20:11"
+    ],
+    "curiosities": [
+      "A palavra hebraica traduzida por \"criou\" (bara') no Antigo Testamento tem sempre Deus como sujeito."
+    ]
+  },
+  {
+    "id": "queda",
+    "order": 20,
+    "period": "Origens (Gn 1–11)",
+    "title": "A queda no Éden",
+    "reference": "Gn 3",
+    "summary": "Adão e Eva desobedecem a Deus, são expulsos do Éden e surge a promessa de Gn 3:15.",
+    "detail": "A serpente questiona a palavra de Deus, o casal come do fruto proibido e as consequências atingem o relacionamento com Deus, entre eles e com a terra. Gn 3:15 anuncia conflito entre a descendência da mulher e a da serpente, texto que a tradição cristã chama de \"protoevangelho\".",
+    "dating": [
+      {
+        "chronology": "sem-consenso",
+        "label": "Sem data consensual",
+        "basis": "O texto não fornece datas absolutas."
+      }
+    ],
+    "people": [
+      "adao",
+      "eva"
+    ],
+    "places": [
+      "eden"
+    ],
+    "crossReferences": [
+      "Rm 5:12-19",
+      "1Co 15:21-22",
+      "Gl 4:4",
+      "Ap 12:9",
+      "Ap 22:1-3"
+    ],
+    "curiosities": [
+      "Gn 2:10-14 cita quatro rios ligados ao Éden; dois deles, Tigre (Hidequel) e Eufrates, são conhecidos até hoje."
+    ]
+  },
+  {
+    "id": "caim-abel",
+    "order": 30,
+    "period": "Origens (Gn 1–11)",
+    "title": "Caim e Abel",
+    "reference": "Gn 4:1-16",
+    "summary": "Caim mata o irmão Abel, primeiro homicídio relatado na Bíblia.",
+    "detail": "A oferta de Abel é aceita e a de Caim não. Deus adverte Caim de que o pecado o espreita (Gn 4:7), mas ele mata o irmão. Mesmo punido, Caim recebe um sinal de proteção (Gn 4:15).",
+    "dating": [
+      {
+        "chronology": "sem-consenso",
+        "label": "Sem data consensual",
+        "basis": "O texto não fornece datas absolutas."
+      }
+    ],
+    "people": [
+      "adao",
+      "eva"
+    ],
+    "places": [],
+    "crossReferences": [
+      "Hb 11:4",
+      "Hb 12:24",
+      "1Jo 3:12",
+      "Mt 23:35",
+      "Jd 11"
+    ],
+    "curiosities": []
+  },
+  {
+    "id": "diluvio",
+    "order": 40,
+    "period": "Origens (Gn 1–11)",
+    "title": "O dilúvio",
+    "reference": "Gn 6–9",
+    "summary": "Deus envia o dilúvio, preserva Noé e sua família na arca e faz aliança simbolizada pelo arco-íris.",
+    "detail": "A arca recebe medidas precisas (Gn 6:15). As águas duram cerca de um ano; a arca para sobre \"os montes de Ararate\" (Gn 8:4), região, não um pico específico. Depois, Deus estabelece aliança com Noé e toda a criação (Gn 9:8-17).",
+    "dating": [
+      {
+        "chronology": "tradicional",
+        "label": "c. 2350 a.C. (cronologia de Ussher)",
+        "basis": "Soma das idades de Gn 5 e 11 no texto massorético; outras versões antigas (Septuaginta) dão números diferentes."
+      },
+      {
+        "chronology": "sem-consenso",
+        "label": "Sem data consensual",
+        "basis": "Estudiosos divergem sobre como ler as genealogias."
+      }
+    ],
+    "people": [
+      "noe",
+      "sem"
+    ],
+    "places": [
+      "ararate"
+    ],
+    "crossReferences": [
+      "Mt 24:37-39",
+      "Hb 11:7",
+      "1Pe 3:20",
+      "2Pe 2:5",
+      "Is 54:9"
+    ],
+    "curiosities": [
+      "Relatos mesopotâmicos de um grande dilúvio, como a Epopeia de Gilgamés (tablete XI), mostram que a memória de uma inundação era conhecida no antigo Oriente Próximo."
+    ]
+  },
+  {
+    "id": "babel",
+    "order": 50,
+    "period": "Origens (Gn 1–11)",
+    "title": "A torre de Babel",
+    "reference": "Gn 11:1-9",
+    "summary": "A humanidade tenta construir uma torre até os céus em Sinar; Deus confunde as línguas e a dispersa.",
+    "detail": "O texto ocorre na terra de Sinar, a Mesopotâmia do sul (Gn 11:2). O material citado, tijolo e betume (Gn 11:3), corresponde às técnicas de construção da região. O nome Babel é ligado ao verbo hebraico para \"confundir\" (Gn 11:9).",
+    "dating": [
+      {
+        "chronology": "sem-consenso",
+        "label": "Sem data consensual",
+        "basis": "O texto não fornece datas absolutas."
+      }
+    ],
+    "people": [],
+    "places": [
+      "sinar"
+    ],
+    "crossReferences": [
+      "At 2:5-11",
+      "Ap 7:9",
+      "Sf 3:9"
+    ],
+    "curiosities": [
+      "Os zigurates mesopotâmicos, torres em degraus de tijolo, são o contexto arquitetônico mais citado para o relato; não há identificação segura de uma torre específica."
+    ]
+  },
+  {
+    "id": "chamado-abraao",
+    "order": 60,
+    "period": "Patriarcas (Gn 12–50)",
+    "title": "O chamado de Abrão",
+    "reference": "Gn 11:31–12:9",
+    "summary": "Deus chama Abrão a deixar sua terra e promete fazer dele uma grande nação e bênção para todas as famílias da terra.",
+    "detail": "A família de Terá sai de Ur dos caldeus rumo a Canaã e se fixa em Harã (Gn 11:31). Ali Abrão recebe a ordem e as promessas (Gn 12:1-3), parte aos 75 anos (Gn 12:4) e chega a Siquém e Betel, onde levanta altares.",
+    "dating": [
+      {
+        "chronology": "tradicional",
+        "label": "c. 2091 a.C.",
+        "basis": "Cálculo a partir de 1Rs 6:1 (480 anos do êxodo ao templo) e Êx 12:40 (430 anos no Egito)."
+      },
+      {
+        "chronology": "academica",
+        "label": "Bronze Médio (c. 2000–1550 a.C.)",
+        "basis": "Faixa em que muitos estudiosos situam os costumes descritos nas narrativas patriarcais."
+      }
+    ],
+    "people": [
+      "tera",
+      "abraao",
+      "sara",
+      "lo"
+    ],
+    "places": [
+      "ur",
+      "hara",
+      "siquem",
+      "betel"
+    ],
+    "crossReferences": [
+      "At 7:2-4",
+      "Hb 11:8-10",
+      "Gl 3:8",
+      "Js 24:2-3",
+      "Ne 9:7"
+    ],
+    "curiosities": [
+      "Estêvão afirma que Deus apareceu a Abraão ainda na Mesopotâmia, antes de Harã (At 7:2)."
+    ]
+  },
+  {
+    "id": "alianca-abraao",
+    "order": 70,
+    "period": "Patriarcas (Gn 12–50)",
+    "title": "A aliança com Abrão",
+    "reference": "Gn 15",
+    "summary": "Abrão crê em Deus, isso lhe é imputado como justiça, e Deus confirma a aliança com um ritual.",
+    "detail": "Gn 15:6 é um dos versículos do AT mais citados no NT. O ritual dos animais partidos (Gn 15:9-17) é um rito de aliança em que apenas Deus, simbolizado pelo fogo, passa entre as partes. Gn 17 acrescenta a circuncisão e a troca de nomes para Abraão e Sara.",
+    "dating": [
+      {
+        "chronology": "tradicional",
+        "label": "c. 2085 a.C.",
+        "basis": "Cronologia tradicional; antes de Gn 16:3, quando Abrão completa dez anos em Canaã."
+      }
+    ],
+    "people": [
+      "abraao",
+      "sara"
+    ],
+    "places": [
+      "hebrom"
+    ],
+    "crossReferences": [
+      "Rm 4:1-5",
+      "Gl 3:6-9",
+      "Tg 2:23",
+      "Jr 34:18-19"
+    ],
+    "curiosities": [
+      "Jr 34:18-19 descreve o mesmo tipo de rito, passar entre as metades de um animal, como forma de selar compromisso."
+    ]
+  },
+  {
+    "id": "sacrificio-isaque",
+    "order": 80,
+    "period": "Patriarcas (Gn 12–50)",
+    "title": "Abraão e Isaque no monte Moriá",
+    "reference": "Gn 22:1-19",
+    "summary": "Deus prova Abraão pedindo Isaque em sacrifício e provê um cordeiro no lugar do filho.",
+    "detail": "Abraão obedece e é impedido no último momento; um carneiro é oferecido em lugar de Isaque. Abraão chama o lugar \"O Senhor proverá\" (Gn 22:14). 2Cr 3:1 identifica o monte Moriá como o local do templo de Salomão em Jerusalém.",
+    "dating": [
+      {
+        "chronology": "tradicional",
+        "label": "c. 2050 a.C.",
+        "basis": "Estimativa tradicional; Isaque já é jovem capaz de carregar a lenha (Gn 22:6)."
+      }
+    ],
+    "people": [
+      "abraao",
+      "isaque"
+    ],
+    "places": [
+      "moria"
+    ],
+    "crossReferences": [
+      "Hb 11:17-19",
+      "Tg 2:21-23",
+      "Jo 1:29",
+      "Rm 8:32",
+      "2Cr 3:1"
+    ],
+    "curiosities": []
+  },
+  {
+    "id": "jaco-betel",
+    "order": 90,
+    "period": "Patriarcas (Gn 12–50)",
+    "title": "O sonho de Jacó em Betel",
+    "reference": "Gn 28:10-22",
+    "summary": "Fugindo de Esaú, Jacó sonha com uma escada entre a terra e o céu e recebe as promessas de Abraão.",
+    "detail": "Deus repete a Jacó as promessas de terra, descendência e bênção (Gn 28:13-15). Jacó chama o lugar de Betel, \"casa de Deus\", antes chamado Luz (Gn 28:19). Mais tarde, em Peniel, recebe o nome Israel (Gn 32:28).",
+    "dating": [
+      {
+        "chronology": "tradicional",
+        "label": "c. 1930 a.C.",
+        "basis": "Cronologia tradicional, a partir das idades de Isaque e Jacó."
+      }
+    ],
+    "people": [
+      "jaco",
+      "isaque",
+      "esau"
+    ],
+    "places": [
+      "betel",
+      "hara"
+    ],
+    "crossReferences": [
+      "Jo 1:51",
+      "Os 12:4",
+      "Gn 35:1-15"
+    ],
+    "curiosities": [
+      "Jesus alude ao sonho de Jacó ao falar a Natanael sobre anjos subindo e descendo sobre o Filho do Homem (Jo 1:51)."
+    ]
+  },
+  {
+    "id": "jose-egito",
+    "order": 100,
+    "period": "Patriarcas (Gn 12–50)",
+    "title": "José no Egito",
+    "reference": "Gn 37–50",
+    "summary": "Vendido pelos irmãos, José se torna governador do Egito e preserva a família durante a fome.",
+    "detail": "José é vendido a mercadores (Gn 37:28), serve na casa de Potifar, é preso e interpreta os sonhos de Faraó (Gn 41). Governa o Egito, reencontra os irmãos e traz Jacó e a família para Gósen (Gn 47:6). Gn 50:20 resume a narrativa: o mal intentado foi tornado em bem.",
+    "dating": [
+      {
+        "chronology": "tradicional",
+        "label": "c. 1876 a.C. (chegada de Jacó ao Egito)",
+        "basis": "430 anos antes do êxodo (Êx 12:40) na cronologia tradicional."
+      },
+      {
+        "chronology": "academica",
+        "label": "Bronze Médio",
+        "basis": "Período com presença documentada de semitas no delta do Nilo."
+      }
+    ],
+    "people": [
+      "jose",
+      "jaco"
+    ],
+    "places": [
+      "egito"
+    ],
+    "crossReferences": [
+      "At 7:9-16",
+      "Hb 11:21-22",
+      "Sl 105:16-22",
+      "Êx 13:19",
+      "Js 24:32"
+    ],
+    "curiosities": [
+      "Os ossos de José foram levados no êxodo e sepultados em Siquém (Êx 13:19; Js 24:32), no campo comprado por Jacó (Gn 33:19)."
+    ]
+  }
+]
